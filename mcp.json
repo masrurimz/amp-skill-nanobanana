@@ -1,0 +1,12 @@
+{
+  "nanobanana": {
+    "command": "uv",
+    "args": ["run", "--directory", "${NANOBANANA_MCP_PATH}", "python", "-m", "nanobanana_mcp_server.server"],
+    "env": {
+      "CLIPROXY_BASE_URL": "${CLIPROXY_BASE_URL}",
+      "CLIPROXY_API_KEY": "${CLIPROXY_API_KEY}",
+      "NANOBANANA_MODEL": "${NANOBANANA_MODEL}",
+      "NO_PROXY": "127.0.0.1,"
+    }
+  }
+}
